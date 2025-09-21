@@ -1,0 +1,55 @@
+[gd_scene load_steps=2 format=3 uid="uid://ga8mfp2qmeua"]
+
+[ext_resource type="FontFile" uid="uid://cwtto4uw1p670" path="res://assets/fonts/Super Trend.ttf" id="1_8gy84"]
+
+[node name="MainMenu" type="Node3D"]
+
+[node name="MainMenuUI" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainMenuUI"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -68.0
+offset_right = 92.0
+offset_bottom = 68.0
+grow_vertical = 2
+
+[node name="Campaign" type="Button" parent="MainMenuUI/VBoxContainer"]
+layout_mode = 2
+text = "Campaign"
+
+[node name="Time Trial" type="Button" parent="MainMenuUI/VBoxContainer"]
+layout_mode = 2
+text = "Time Trial"
+
+[node name="Settings" type="Button" parent="MainMenuUI/VBoxContainer"]
+layout_mode = 2
+text = "Settings
+"
+
+[node name="Quit Game" type="Button" parent="MainMenuUI/VBoxContainer"]
+layout_mode = 2
+text = "Quit Game"
+
+[node name="Label" type="Label" parent="MainMenuUI"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 293.0
+grow_horizontal = 2
+theme_override_colors/font_shadow_color = Color(0.194349, 0.194349, 0.194349, 1)
+theme_override_constants/shadow_offset_x = 12
+theme_override_constants/shadow_offset_y = 9
+theme_override_fonts/font = ExtResource("1_8gy84")
+theme_override_font_sizes/font_size = 100
+text = "Marble Ball Run"
+horizontal_alignment = 1
+vertical_alignment = 1

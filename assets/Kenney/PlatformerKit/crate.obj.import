@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b035jg8sj6d6w"
+path="res://.godot/imported/crate.obj-35fe054fbacf4e547a04e3ffcf72fd27.mesh"
+
+[deps]
+
+files=["res://.godot/imported/crate.obj-35fe054fbacf4e547a04e3ffcf72fd27.mesh"]
+
+source_file="res://assets/Kenney/PlatformerKit/crate.obj"
+dest_files=["res://.godot/imported/crate.obj-35fe054fbacf4e547a04e3ffcf72fd27.mesh", "res://.godot/imported/crate.obj-35fe054fbacf4e547a04e3ffcf72fd27.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

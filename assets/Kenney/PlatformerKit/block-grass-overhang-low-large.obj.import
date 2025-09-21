@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cf6a460vmlx4p"
+path="res://.godot/imported/block-grass-overhang-low-large.obj-d5981fe5fdd1a7e50a4ca975c8fed866.mesh"
+
+[deps]
+
+files=["res://.godot/imported/block-grass-overhang-low-large.obj-d5981fe5fdd1a7e50a4ca975c8fed866.mesh"]
+
+source_file="res://assets/Kenney/PlatformerKit/block-grass-overhang-low-large.obj"
+dest_files=["res://.godot/imported/block-grass-overhang-low-large.obj-d5981fe5fdd1a7e50a4ca975c8fed866.mesh", "res://.godot/imported/block-grass-overhang-low-large.obj-d5981fe5fdd1a7e50a4ca975c8fed866.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
